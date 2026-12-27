@@ -62,3 +62,4 @@ Set up your folders on day one, assets, scripts, and one clearly named build fol
 AppGameKit, AppGameKit Studio and Appgamekit Studio Pro are trademarks of The Game Creators Ltd. This page is an independent editorial write-up, not official documentation or an endorsement by the vendor.
 
 <!-- m:b2ba38b2c6 -->
+
